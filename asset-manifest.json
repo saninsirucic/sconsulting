@@ -1,12 +1,12 @@
 {
     "files":  {
                   "main.css":  "/sconsulting/static/app.css",
-                  "main.js":  "/sconsulting/static/app.js?v=5988f7ca609474e9",
+                  "main.js":  "/sconsulting/static/app.js?v=50739a0d522d46fc",
                   "static/media/logo.png":  "/sconsulting/static/logo-HMCKPEHX.png",
                   "index.html":  "/sconsulting/index.html"
               },
     "entrypoints":  [
                         "static/app.css",
-                        "static/app.js?v=5988f7ca609474e9"
+                        "static/app.js?v=50739a0d522d46fc"
                     ]
 }
